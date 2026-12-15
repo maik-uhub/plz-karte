@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10",
+ "stand": "2026-12-15",
  "layer": [
   {
    "datei": "gewerk-dach.geojson",
@@ -129,7 +129,7 @@
   {
    "datei": "finanzierung-cpl.geojson",
    "name": "Finanzierung CPL",
-   "eintraege": 6
+   "eintraege": 7
   },
   {
    "datei": "finanzierung-revshare.geojson",
