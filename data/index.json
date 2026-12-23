@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22",
+ "stand": "2026-12-23",
  "layer": [
   {
    "datei": "gewerk-dach.geojson",
@@ -102,6 +102,11 @@
    "eintraege": 1
   },
   {
+   "datei": "s-partner-innenausbau.geojson",
+   "name": "S-Partner Innenausbau",
+   "eintraege": 1
+  },
+  {
    "datei": "s-partner-inneneinrichtung.geojson",
    "name": "S-Partner Inneneinrichtung",
    "eintraege": 1
@@ -115,11 +120,6 @@
    "datei": "s-partner-photovoltaik.geojson",
    "name": "S-Partner Photovoltaik",
    "eintraege": 2
-  },
-  {
-   "datei": "s-partner-wallbox.geojson",
-   "name": "S-Partner Wallbox",
-   "eintraege": 1
   },
   {
    "datei": "s-partner-waermepumpe.geojson",
